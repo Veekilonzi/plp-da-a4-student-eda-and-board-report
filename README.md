@@ -31,6 +31,8 @@ An analysis of Duka Electronics sales data covering January–June 2026. The pro
 - Jupyter Notebook
 - Looker Studio
 
+<<<<<<< HEAD
+
 ## Project Structure
 
 ```text
@@ -108,7 +110,7 @@ Duka Electronics generated KES 71,792,500 from 1,000 orders and sold 3,012 units
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/plp-da-a4-student-eda-and-board-report.git
+git clone https://github.com/Veekilonzi/plp-da-a4-student-eda-and-board-report.git
 ```
 
 ### 2. Open the project folder
@@ -144,4 +146,20 @@ The interactive Duka Electronics dashboard is documented in `dashboard.md`, incl
 
 ## Author
 
-**Veronica Kilonzi**
+# **Veronica Kilonzi**
+
+## Project Files
+
+- `generate_data.py` – Generates the student performance and Duka Electronics datasets.
+- `student_eda.ipynb` – Student performance exploratory data analysis.
+- `board_report.ipynb` – Duka Electronics board report and chart makeover.
+- `figures/` – Exported charts.
+- `reports/` – Final one-page board report.
+- `dashboard.md` – Looker Studio dashboard link and screenshots.
+- `requirements.txt` – Required Python libraries.
+
+## Author
+
+Veronica Kilonzi
+
+> > > > > > > aa5009f0d0ab6c60441ad1d17fbe2bb4548a7371
